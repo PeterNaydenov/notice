@@ -1,6 +1,14 @@
 # Release History
 
 
+### 2.6.3 ( 2026-12-25 )
+- [x] Dev deps update. Typescript - v.7.1.2;
+- [x] Dev deps update. Rollup - v.5.2.1;
+- [x] Dev deps update. Vitest - v.5.1.2;
+- [x] Dev deps update. @rollup/plugin-terser - v.1.1.0;
+- [x] Dev deps update. @rollup/plugin-commonjs - v.29.1.2;
+- [x] Dev deps update. @rollup/plugin-node-resolve - v.16.1.0;
+
 
 ### 2.6.2 ( 2026-10-13 )
 - [x] Fix: TypeScript types were not found by consumers using `moduleResolution` `node16`, `nodenext` or `bundler`. The `exports` map now has `types` conditions for `import` and `require`;
