@@ -1,7 +1,7 @@
 {
   "name": "@peter.naydenov/notice",
   "description": "Event emitter - NOTICE",
-  "version": "2.6.2",
+  "version": "2.6.3",
   "license": "MIT",
   "author": "Peter Naydenov",
   "main": "./src/main.js",
